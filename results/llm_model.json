@@ -1,0 +1,13 @@
+{
+ "model": "qwen2.5:7b",
+ "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+ "ollama": "0.40.25",
+ "settings": {
+  "temperature": 0,
+  "seed": 1,
+  "num_ctx": 2048,
+  "num_thread": 2
+ },
+ "system_prompt": "You repair a graph of ship-tracking (AIS) data from Danish waters. You get one problem, the facts that are known, and a list of possible repairs. Choose the one repair that is most likely right. Answer with JSON only: {\"choice\": \"<letter>\", \"reason\": \"<one short sentence>\"}",
+ "example_prompt": "see prompt() in shipgraph/llm.py"
+}

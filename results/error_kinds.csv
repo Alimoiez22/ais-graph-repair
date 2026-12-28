@@ -1,0 +1,9 @@
+repairer,outcome,cases
+automatic,chose the wrong repair for a meeting,4
+automatic,followed the larger number of reports,20
+automatic,right,21
+llm,chose the wrong repair for a meeting,4
+llm,chose the wrong value although it had fewer reports,7
+llm,followed the larger number of reports,7
+llm,right,26
+llm,said it cannot tell,1

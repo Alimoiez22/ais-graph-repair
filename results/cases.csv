@@ -1,0 +1,91 @@
+case_id,rule,set,right,wrong_has_more_reports,valid
+c01,5,injected,drop_second,True,drop_second drop_first
+c02,8,natural,,,anchored moored
+c03,8,natural,,,anchored moored
+c04,2,injected,value_2,True,value_2 value_1
+c05,2,natural,,,value_2 value_1
+c06,8,natural,,,moored anchored
+c07,1,natural,,,value_2 value_1
+c08,8,natural,,,anchored moored
+c09,3,natural,,,swap
+c10,3,natural,,,set:Fishing set:Tug set:Cargo set:Other set:Pleasure set:Tanker set:Sailing set:Passenger
+c11,4,injected,drop_second,True,drop_first drop_second
+c12,6,injected,delete,,fix_position delete
+c13,3,natural,,,tenth
+c14,3,natural,,,set:Other set:Tug set:Sailing set:Cargo set:Passenger set:Fishing set:Pleasure set:Tanker
+c15,2,injected,value_1,False,value_1 value_2
+c16,6,injected,delete,,delete fix_position
+c17,5,injected,drop_second,True,drop_first drop_second
+c18,3,natural,,,set:Passenger set:Cargo set:Sailing set:Fishing set:Other set:Pleasure set:Tanker set:Tug
+c19,7,natural,,,speed status
+c20,6,injected,fix_position,,delete fix_position
+c21,1,injected,value_2,True,value_1 value_2
+c22,5,injected,drop_first,False,drop_second drop_first
+c23,6,injected,delete,,delete fix_position
+c24,2,injected,value_2,True,value_2 value_1
+c25,2,injected,value_2,True,value_1 value_2
+c26,1,injected,value_1,False,value_2 value_1
+c27,2,injected,value_1,False,value_1 value_2
+c28,3,natural,,,set:Cargo set:Sailing set:Passenger set:Other set:Tug set:Fishing set:Pleasure set:Tanker
+c29,1,injected,value_1,False,value_2 value_1
+c30,7,natural,,,speed status
+c31,4,injected,drop_second,True,drop_first drop_second
+c32,6,injected,delete,,delete fix_position
+c33,7,natural,,,status speed
+c34,7,natural,,,status speed
+c35,8,natural,,,moored anchored
+c36,4,injected,drop_second,False,drop_first drop_second
+c37,2,injected,value_2,True,value_2 value_1
+c38,3,natural,,,set:Fishing set:Pleasure set:Tug set:Cargo set:Passenger set:Tanker set:Other set:Sailing
+c39,3,natural,,,set:Tanker set:Sailing set:Tug set:Fishing set:Cargo set:Pleasure set:Other set:Passenger
+c40,3,natural,,,set:Passenger set:Pleasure set:Cargo set:Fishing set:Tanker set:Tug set:Other set:Sailing
+c41,6,injected,delete,,delete fix_position
+c42,7,natural,,,status speed
+c43,2,natural,,,value_2 value_1
+c44,7,natural,,,status speed
+c45,5,injected,drop_first,True,drop_second drop_first
+c46,8,natural,,,moored anchored
+c47,4,injected,drop_second,False,drop_second drop_first
+c48,5,injected,drop_second,True,drop_second drop_first
+c49,8,natural,,,moored anchored
+c50,1,injected,value_2,True,value_1 value_2
+c51,7,natural,,,status speed
+c52,3,natural,,,set:Tanker set:Passenger set:Other set:Fishing set:Cargo set:Tug set:Pleasure set:Sailing
+c53,8,natural,,,moored anchored
+c54,4,injected,drop_first,True,drop_first drop_second
+c55,6,injected,fix_position,,fix_position delete
+c56,7,natural,,,speed status
+c57,2,injected,value_1,False,value_2 value_1
+c58,1,injected,value_1,False,value_2 value_1
+c59,5,injected,drop_second,False,drop_first drop_second
+c60,8,natural,,,moored anchored
+c61,7,natural,,,status speed
+c62,7,natural,,,speed status
+c63,8,natural,,,anchored moored
+c64,2,natural,,,value_1 value_2
+c65,1,injected,value_2,True,value_2 value_1
+c66,1,injected,value_2,True,value_1 value_2
+c67,8,natural,,,anchored moored
+c68,7,natural,,,speed status
+c69,7,natural,,,speed status
+c70,2,injected,value_1,False,value_2 value_1
+c71,5,injected,drop_first,True,drop_first drop_second
+c72,3,natural,,,set:Cargo set:Pleasure set:Sailing set:Fishing set:Tanker set:Tug set:Other set:Passenger
+c73,1,injected,value_1,False,value_1 value_2
+c74,7,natural,,,speed status
+c75,1,injected,value_2,True,value_2 value_1
+c76,5,injected,drop_second,False,drop_second drop_first
+c77,3,natural,,,swap
+c78,6,injected,fix_position,,delete fix_position
+c79,5,injected,drop_second,False,drop_first drop_second
+c80,4,injected,drop_second,False,drop_first drop_second
+c81,4,injected,drop_first,False,drop_first drop_second
+c82,3,natural,,,swap
+c83,8,natural,,,anchored moored
+c84,4,injected,drop_second,True,drop_second drop_first
+c85,8,natural,,,anchored moored
+c86,2,injected,value_2,True,value_1 value_2
+c87,3,natural,,,set:Cargo set:Passenger set:Tug set:Other set:Sailing set:Tanker set:Pleasure set:Fishing
+c88,6,injected,fix_position,,delete fix_position
+c89,4,injected,drop_first,True,drop_second drop_first
+c90,3,natural,,,set:Sailing set:Fishing set:Tug set:Tanker set:Pleasure set:Passenger set:Cargo set:Other

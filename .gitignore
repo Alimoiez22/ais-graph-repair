@@ -1,0 +1,8 @@
+# Raw ship data and everything derived from it stay out of git (DMA conditions)
+data/*.csv
+data/*.zip
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/

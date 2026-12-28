@@ -1,0 +1,31 @@
+[project]
+name = "ais-graph-repair"
+version = "0.1.0"
+description = "Ship-tracking data as a graph, and three ways to repair it"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1",
+    "neo4j>=5.26,<6",
+    "numpy>=2",
+    "pandas>=2.2",
+    "pyarrow>=18",
+    "pyproj>=3.7",
+    "shapely>=2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+app = ["streamlit>=1.40"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B"]
+ignore = ["E731"]
